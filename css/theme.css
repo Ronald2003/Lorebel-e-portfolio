@@ -1564,6 +1564,130 @@ a:focus-visible,
   white-space: nowrap;
 }
 
+/* PDF Document Preview */
+.pdf-card {
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  background: var(--sand-frame);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-media);
+}
+
+.pdf-frame-wrap {
+  background: #ffffff;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: 560px;
+  border: 0;
+  background: #ffffff;
+}
+
+.pdf-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  background: rgba(246, 236, 222, 0.94);
+  border-top: 1px solid var(--border-soft);
+}
+
+.pdf-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.pdf-caption {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+}
+
+.pdf-hint {
+  margin: 0;
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+/* Live App Preview */
+.app-preview-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-media);
+  overflow: hidden;
+  background: var(--sand-frame);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-media);
+}
+
+.app-preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(246, 236, 222, 0.94);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.app-preview-url {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+  word-break: break-all;
+}
+
+.app-preview-frame {
+  background: #ffffff;
+}
+
+.app-preview-iframe {
+  width: 100%;
+  height: 620px;
+  border: 0;
+  background: #ffffff;
+}
+
+.app-preview-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  background: rgba(246, 236, 222, 0.94);
+  border-top: 1px solid var(--border-soft);
+}
+
+.app-preview-desc {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--ink-secondary);
+  max-width: 48ch;
+}
+
+@media (max-width: 640px) {
+  .pdf-iframe {
+    height: 440px;
+  }
+
+  .app-preview-iframe {
+    height: 460px;
+  }
+
+  .pdf-card-foot,
+  .app-preview-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
 /* Live App Link Card & Upcoming Card */
 .resource-card {
   border-radius: var(--radius-media);

@@ -103,18 +103,19 @@ export const PORTFOLIO_DATA = {
       pageNumber: "02",
       title: "Teachable Machine Exploration",
       subtitle: "Training a Machine Learning Model",
-      mediaLabel: "To Be Followed",
-      pending: true,
-      cover: null,
-      coverTag: "Teachable Machine · Coming Soon",
+      mediaLabel: "Photo",
+      cover: "assets/activities/act-02/01-teachable-machine-preview.jpg",
+      coverAlt: "Teachable Machine preview panel showing a trained model classifying an object as a gift",
       media: {
-        type: "upcoming",
-        badge: "To Be Followed",
-        heading: "Activity Documentation Coming Soon",
-        note: "Outputs, screenshots, and reflection for the Teachable Machine activity will be added here once finalized.",
+        type: "photo",
+        src: "assets/activities/act-02/01-teachable-machine-preview.jpg",
+        alt: "Laptop screen showing the Teachable Machine Preview panel with a trained model detecting a wrapped gift on the webcam input at 98 percent confidence",
+        caption:
+          "Teachable Machine — Model Trained preview: the webcam input is classified as “Gift” at 98% confidence",
       },
       paragraphs: [
-        "Documentation and reflection for Activity 2 (Teachable Machine Exploration) are scheduled to follow. As noted in the overall course reflection, training a model in Teachable Machine demonstrated that building interactive learning tools is possible even without advanced coding skills.",
+        "Using Teachable Machine showed me that even without coding skills, I can train an AI model using clear, high-quality samples.",
+        "Refining blurry inputs into clearer examples from different angles taught me patience and organization while improving the model's accuracy. Overall, this activity proved that AI can be a simple, creative, and helpful tool for future Home Economics teachers, such as helping students sort baking tools or ingredients.",
       ],
     },
     {
@@ -124,27 +125,16 @@ export const PORTFOLIO_DATA = {
       title: "AI-Generated Lesson Plan",
       subtitle: "Bread and Pastry Production · Straight Dough Method",
       mediaLabel: "Document",
-      cover: "assets/activities/act-03/page-01.jpg",
-      coverAlt: "Bread and Pastry Production Lesson Plan generated with AI",
+      cover: null,
+      coverAlt: "",
       media: {
-        type: "document",
-        pages: [
-          {
-            src: "assets/activities/act-03/page-01.jpg",
-            alt: "Lesson Plan Page 1 — Objectives and Subject Matter on Bread and Pastry Production",
-            caption: "Page 1 — Lesson Objectives & Subject Matter",
-          },
-          {
-            src: "assets/activities/act-03/page-02.jpg",
-            alt: "Lesson Plan Page 2 — Learning Procedure using 4A's Model",
-            caption: "Page 2 — Learning Procedure (4A's Model)",
-          },
-          {
-            src: "assets/activities/act-03/page-03.jpg",
-            alt: "Lesson Plan Page 3 — Application, Evaluation Rubric, Assignment, and References",
-            caption: "Page 3 — Evaluation Rubric, Assignment & APA References",
-          },
-        ],
+        type: "pdf",
+        src: "Grade10_Bread_and_Pastry_Lesson_Plan_APA.pdf",
+        title: "Grade 10 Bread and Pastry Production Lesson Plan",
+        tag: "PDF Document · 4 Pages",
+        caption:
+          "Understanding Yeast Bread: The Science and Art of the Straight Dough Method — Grade 10 (TLE/TVL-BPP) · 4 pages",
+        buttonLabel: "Open PDF in New Tab",
       },
       paragraphs: [
         "During our activity, we needed to create an AI-generated lesson plan. At first, I told myself that this would be easy since we would use AI to quickly generate a lesson, only to realize that it requires a clear prompt so that the lesson plan is generated properly. Choosing a lesson on Bread and Pastry was a huge help because it directly connects to my major in Home Economics, letting me produce a clear outline with learning objectives, motivation, and baking steps in just a few minutes.",
@@ -192,62 +182,16 @@ export const PORTFOLIO_DATA = {
       title: "AI-Generated Presentation via Gamma",
       subtitle: "Bread and Pastries Visual Slide Deck",
       mediaLabel: "Slides",
-      cover: "assets/activities/act-05/slides/slide-01.png",
-      coverAlt: "Bread and pastries title slide generated via Gamma",
+      cover: null,
+      coverAlt: "",
       media: {
-        type: "slides",
-        slides: [
-          {
-            src: "assets/activities/act-05/slides/slide-01.png",
-            alt: "Slide 1 — Bread and pastries title cover",
-            caption: "Slide 1 — Title: Bread and pastries",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-02.png",
-            alt: "Slide 2 — Four ingredients, endless possibilities",
-            caption: "Slide 2 — Four ingredients, endless possibilities",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-03.png",
-            alt: "Slide 3 — Fermentation gives bread its life",
-            caption: "Slide 3 — Fermentation gives bread its life",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-04.png",
-            alt: "Slide 4 — From dough to shape",
-            caption: "Slide 4 — From dough to shape",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-05.png",
-            alt: "Slide 5 — Crust and crumb tell the story",
-            caption: "Slide 5 — Crust and crumb tell the story",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-06.png",
-            alt: "Slide 6 — Layers are a feat of precision",
-            caption: "Slide 6 — Layers are a feat of precision",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-07.png",
-            alt: "Slide 7 — The pastry family tree",
-            caption: "Slide 7 — The pastry family tree",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-08.png",
-            alt: "Slide 8 — Shape changes the experience",
-            caption: "Slide 8 — Shape changes the experience",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-09.png",
-            alt: "Slide 9 — Pair texture with contrast",
-            caption: "Slide 9 — Pair texture with contrast",
-          },
-          {
-            src: "assets/activities/act-05/slides/slide-10.png",
-            alt: "Slide 10 — Good baking is controlled transformation",
-            caption: "Slide 10 — Good baking is controlled transformation",
-          },
-        ],
+        type: "pdf",
+        src: "Bread-and-pastries.pdf",
+        title: "Bread and Pastries — AI-Generated Presentation via Gamma",
+        tag: "PDF Slides · 10 Pages",
+        caption:
+          "Bread and Pastries visual slide deck generated with Gamma — 10 slides",
+        buttonLabel: "Open PDF in New Tab",
       },
       paragraphs: [
         "Using the Gamma application to create an AI-generated presentation about Bread and Pastry showed me a faster way to build detailed slides. Previously, I spent a lot of time choosing themes, fixing layouts, and organizing bullet points. With AI, the basic flow and slide design were created quickly, saving significant effort. Even so, I noticed some slides had too much text or overly small fonts, so I edited them to make the words shorter, clearer, and focused on important baking steps and kitchen safety.",
@@ -260,18 +204,21 @@ export const PORTFOLIO_DATA = {
       pageNumber: "06",
       title: "AI-Generated Educational App",
       subtitle: "Interactive Classroom Application",
-      mediaLabel: "To Be Followed",
-      pending: true,
+      mediaLabel: "Live App",
       cover: null,
-      coverTag: "Educational App · To Be Followed",
+      coverAlt: "",
       media: {
-        type: "upcoming",
-        badge: "To Be Followed",
-        heading: "Activity Documentation Coming Soon",
-        note: "Outputs, screenshots, and reflection for Activity 6 will be added here once finalized.",
+        type: "app",
+        url: "https://maison-levain.ai.studio/",
+        title: "Maison Levain — AI-Generated Educational App",
+        tag: "Live App Preview",
+        description:
+          "Maison Levain: an AI-generated artisan bakery website with an interactive baker's percentage studio for Bread and Pastry learners.",
+        buttonLabel: "Open App in New Tab",
       },
       paragraphs: [
-        "Documentation and reflection for Activity 6 are scheduled to follow. As noted in the overall course reflection, trying out an AI-generated application showed that creating helpful learning tools is possible even without advanced coding skills.",
+        "For this activity, we created an AI-generated educational application. My output is Maison Levain, an artisan bread and viennoiserie website with an interactive baker's percentage studio — a digital tool that lets learners compute and adjust ingredient ratios for bread formulas.",
+        "Instead of only reading about baker's percentages, students can experiment with the studio and see how flour, water, yeast, and salt change a dough. The app is embedded below so you can try it right here, and it can also be opened in a new tab.",
       ],
     },
     {

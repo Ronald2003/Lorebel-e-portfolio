@@ -32,7 +32,7 @@ const CSP = [
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data:",
   "media-src 'self'",
-  "frame-src 'none'",
+  "frame-src 'self' https://maison-levain.ai.studio",
   "connect-src 'self'",
   "object-src 'none'",
   "base-uri 'self'",

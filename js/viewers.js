@@ -236,6 +236,71 @@ function createDriveVideoAndGallery(media, onOpenLightbox) {
   return stack;
 }
 
+function createPdfViewer(media) {
+  const card = el("div", "pdf-card");
+
+  const frameWrap = el("div", "pdf-frame-wrap");
+  const iframe = el("iframe", "pdf-iframe");
+  iframe.src = `${media.src}#view=FitH`;
+  iframe.title = media.title || "PDF document preview";
+  iframe.loading = "lazy";
+  frameWrap.appendChild(iframe);
+  card.appendChild(frameWrap);
+
+  const foot = el("div", "pdf-card-foot");
+  const meta = el("div", "pdf-meta");
+  meta.appendChild(el("span", "pill-tag pdf-tag", media.tag || "PDF Document"));
+  if (media.caption) {
+    meta.appendChild(el("p", "pdf-caption", media.caption));
+  }
+  meta.appendChild(
+    el("p", "pdf-hint", "If the preview does not load on your device, open the PDF in a new tab."),
+  );
+
+  const extBtn = el("a", "btn-secondary", `${media.buttonLabel || "Open PDF"} ↗`);
+  extBtn.href = media.src;
+  extBtn.target = "_blank";
+  extBtn.rel = "noopener noreferrer";
+
+  foot.append(meta, extBtn);
+  card.appendChild(foot);
+
+  return card;
+}
+
+function createAppPreview(media) {
+  const card = el("div", "app-preview-card");
+
+  const topbar = el("div", "app-preview-bar");
+  topbar.appendChild(el("span", "pill-tag", media.tag || "Live App Preview"));
+  topbar.appendChild(
+    el("span", "app-preview-url", media.url.replace(/^https?:\/\//, "").replace(/\/$/, "")),
+  );
+  card.appendChild(topbar);
+
+  const frame = el("div", "app-preview-frame");
+  const iframe = el("iframe", "app-preview-iframe");
+  iframe.src = media.url;
+  iframe.title = media.title || "Live educational app preview";
+  iframe.loading = "lazy";
+  iframe.setAttribute("allow", "fullscreen");
+  frame.appendChild(iframe);
+  card.appendChild(frame);
+
+  const foot = el("div", "app-preview-foot");
+  if (media.description) {
+    foot.appendChild(el("p", "app-preview-desc", media.description));
+  }
+  const extBtn = el("a", "btn-primary", `${media.buttonLabel || "Open App"} ↗`);
+  extBtn.href = media.url;
+  extBtn.target = "_blank";
+  extBtn.rel = "noopener noreferrer";
+  foot.appendChild(extBtn);
+
+  card.appendChild(foot);
+  return card;
+}
+
 export function buildMediaViewer(media, onOpenLightbox) {
   if (!media || !media.type) {
     return el("div", "resource-card");
@@ -275,6 +340,12 @@ export function buildMediaViewer(media, onOpenLightbox) {
         mode: "document",
         onOpenLightbox,
       });
+
+    case "pdf":
+      return createPdfViewer(media);
+
+    case "app":
+      return createAppPreview(media);
 
     case "drive-video-gallery":
       return createDriveVideoAndGallery(media, onOpenLightbox);
